@@ -1,0 +1,21 @@
+{
+  "name": "Gps Plus Repo",
+  "identifier": "com.teeqp13.gpsplus",
+  "sourceURL": "https://teeqp13-ops.github.io/gpsplus-repo/apps.json",
+  "apps": [
+    {
+      "name": "Gps Plus",
+      "bundleIdentifier": "thewonderofyou.Feather",
+      "developerName": "Samara M",
+      "version": "2.8.2",
+      "versionDate": "2024-07-03",
+      "versionDescription": "Gps Plus App",
+      "downloadURL": "https://raw.githubusercontent.com/teeqp13-ops/gpsplus-repo/master/GpsPlus.ipa",
+      "localizedDescription": "Gps Plus Application",
+      "iconURL": "https://raw.githubusercontent.com/teeqp13-ops/gpsplus-repo/master/icon.png",
+      "tintColor": "#007AFF",
+      "size": 14365491,
+      "screenshotURLs": []
+    }
+  ]
+}
